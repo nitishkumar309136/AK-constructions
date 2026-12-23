@@ -85,6 +85,8 @@ for p in pages:
         if needle not in h:
             err(p, f"{what} missing")
     versions.update(re.findall(r"(?:style\.css|main\.js)\?v=(\d+)", h))
+    if "akconstructionandhomedesign.com';if(l.hostname" not in h.split("</head>")[0]:
+        err(p, "missing the www/http -> https redirect script in <head>")
     if p == "404.html":
         continue
     title = html.unescape(re.search(r"<title>(.*?)</title>", h, re.S).group(1))
