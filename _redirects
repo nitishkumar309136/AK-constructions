@@ -41,3 +41,9 @@
 /services.html /services 301
 /singhia-samastipur.html /singhia-samastipur 301
 /teghra-begusarai.html /teghra-begusarai 301
+
+# Common misspelling "begusrai" -> correct pages
+/architect-in-begusrai /architect-in-begusarai 301
+/civil-engineer-begusrai /civil-engineer-begusarai 301
+/interior-designer-begusrai /interior-designer-begusarai 301
+/begusrai /begusarai 301
